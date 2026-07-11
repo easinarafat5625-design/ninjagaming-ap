@@ -1,0 +1,1355 @@
+/* =========================================
+   NINJA GAMING - COMPLETE STYLE.CSS
+========================================= */
+
+/* ========== GLOBAL ========== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080b10;
+    color: #c8cbd0;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    transition: 0.3s;
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+/* ========== ANNOUNCEMENT ========== */
+
+.announcement-bar {
+    background: linear-gradient(90deg, #ff007f, #7b00ff);
+    color: white;
+    text-align: center;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* ========== HEADER ========== */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 5%;
+
+    background: rgba(12, 16, 22, 0.97);
+    backdrop-filter: blur(10px);
+
+    border-bottom: 2px solid #45f3ff;
+}
+
+.logo h1 {
+    color: #45f3ff;
+    font-size: 24px;
+    text-shadow: 0 0 15px #45f3ff;
+}
+
+.logo small {
+    color: #ff007f;
+    letter-spacing: 2px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar a {
+    color: #ddd;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.navbar a:hover {
+    color: #45f3ff;
+    text-shadow: 0 0 10px #45f3ff;
+}
+
+.header-actions {
+    display: flex;
+    gap: 10px;
+}
+
+#login-btn,
+#menu-btn {
+    padding: 9px 15px;
+    border: 1px solid #45f3ff;
+    background: transparent;
+    color: #45f3ff;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#login-btn:hover,
+#menu-btn:hover {
+    background: #45f3ff;
+    color: #080b10;
+    box-shadow: 0 0 15px rgba(69, 243, 255, 0.5);
+}
+
+#menu-btn {
+    display: none;
+    font-size: 20px;
+}
+
+
+/* ========== HERO ========== */
+
+.hero {
+    min-height: 70vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 60px 20px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(69, 243, 255, 0.15),
+            transparent 45%
+        ),
+        radial-gradient(
+            circle at top right,
+            rgba(255, 0, 127, 0.1),
+            transparent 30%
+        ),
+        linear-gradient(
+            rgba(8, 11, 16, 0.7),
+            #080b10
+        );
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.small-title {
+    color: #ff007f;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.hero h2 {
+    color: white;
+    font-size: clamp(40px, 8vw, 75px);
+    line-height: 1.1;
+    margin: 15px 0;
+}
+
+.hero h2 span {
+    color: #45f3ff;
+    text-shadow:
+        0 0 10px #45f3ff,
+        0 0 25px rgba(69, 243, 255, 0.5);
+}
+
+.hero-content > p:not(.small-title) {
+    max-width: 650px;
+    margin: auto;
+    font-size: 17px;
+}
+
+.hero-buttons {
+    margin-top: 25px;
+
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+
+    flex-wrap: wrap;
+}
+
+.cta-btn {
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary {
+    background: #45f3ff;
+    color: #080b10;
+    border: 2px solid #45f3ff;
+}
+
+.primary:hover {
+    box-shadow: 0 0 20px rgba(69, 243, 255, 0.7);
+    transform: translateY(-3px);
+}
+
+.secondary {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.secondary:hover {
+    background: white;
+    color: #080b10;
+    transform: translateY(-3px);
+}
+
+
+/* ========== LIVE STATISTICS ========== */
+
+.stats {
+    padding: 30px 5%;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.stat-box {
+    background: #131923;
+    padding: 25px 15px;
+    text-align: center;
+
+    border: 1px solid #27313f;
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.stat-box:hover {
+    transform: translateY(-5px);
+    border-color: #45f3ff;
+}
+
+.stat-box h3 {
+    color: #45f3ff;
+    font-size: 30px;
+}
+
+.stat-box p {
+    color: #aaa;
+}
+
+
+/* ========== GENERAL SECTIONS ========== */
+
+.section {
+    padding: 70px 5%;
+}
+
+.section:nth-of-type(even) {
+    background: rgba(19, 25, 35, 0.15);
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title p {
+    color: #ff007f;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.section-title h2 {
+    color: white;
+    font-size: 32px;
+    margin-top: 5px;
+}
+
+
+/* ========== GAME MODES ========== */
+
+.mode-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.mode-card {
+    background: #131923;
+    border: 1px solid #27313f;
+    border-radius: 12px;
+
+    padding: 30px 20px;
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+.mode-card:hover {
+    transform: translateY(-8px);
+    border-color: #45f3ff;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.3),
+        0 0 15px rgba(69, 243, 255, 0.1);
+}
+
+.mode-icon {
+    font-size: 45px;
+}
+
+.mode-card h3 {
+    color: #45f3ff;
+    margin: 10px 0;
+}
+
+
+/* ========== TOURNAMENTS ========== */
+
+.tournament-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.tournament-card {
+    position: relative;
+
+    background: #131923;
+    padding: 25px;
+
+    border-radius: 12px;
+    border: 1px solid #27313f;
+
+    transition: 0.3s;
+}
+
+.tournament-card:hover {
+    transform: translateY(-5px);
+    border-color: #ff007f;
+}
+
+.tournament-card h3 {
+    color: white;
+    margin: 25px 0 10px;
+}
+
+.game-status {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+
+    padding: 5px 10px;
+
+    background: #ff007f;
+    color: white;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.tournament-info {
+    margin: 20px 0;
+    padding: 15px;
+
+    background: #080b10;
+    border-radius: 8px;
+}
+
+.tournament-info p {
+    margin: 7px 0;
+}
+
+.tournament-info span {
+    color: #45f3ff;
+    font-weight: bold;
+}
+
+.register-btn,
+.submit-registration {
+    width: 100%;
+    padding: 13px;
+
+    border: none;
+    border-radius: 6px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff007f,
+            #7b00ff
+        );
+
+    color: white;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.register-btn:hover,
+.submit-registration:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 0 20px rgba(255, 0, 127, 0.4);
+}
+
+
+/* ========== HOW TO JOIN ========== */
+
+.steps-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.step {
+    background: #131923;
+    padding: 25px;
+
+    border-left: 4px solid #45f3ff;
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.step:hover {
+    transform: translateY(-5px);
+    border-left-color: #ff007f;
+}
+
+.step span {
+    font-size: 35px;
+    color: rgba(69, 243, 255, 0.3);
+    font-weight: bold;
+}
+
+.step h3 {
+    color: white;
+    margin: 5px 0;
+}
+
+
+/* ========== FORMS ========== */
+
+#registration-form,
+#result-form,
+#contact-form {
+    max-width: 700px;
+    margin: auto;
+
+    padding: 30px;
+
+    background: #131923;
+
+    border: 1px solid #27313f;
+    border-radius: 12px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+
+    color: #45f3ff;
+
+    margin-bottom: 7px;
+
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+
+    padding: 13px;
+
+    background: #080b10;
+
+    border: 1px solid #344050;
+    color: white;
+
+    border-radius: 6px;
+    outline: none;
+
+    transition: 0.3s;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #666;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #45f3ff;
+
+    box-shadow:
+        0 0 10px rgba(69, 243, 255, 0.15);
+}
+
+select option {
+    background: #080b10;
+    color: white;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.form-group small {
+    display: block;
+    margin-top: 8px;
+
+    color: #888;
+    font-size: 12px;
+}
+
+.form-message {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+/* ========== TEAM MEMBERS ========== */
+
+.team-members {
+    margin: 20px 0;
+    padding: 20px;
+
+    background: #0d1118;
+
+    border: 1px solid #27313f;
+    border-radius: 8px;
+}
+
+.team-members h3 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.member {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+
+/* ========== PLAYER DASHBOARD ========== */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.dashboard-card {
+    background: #131923;
+
+    border: 1px solid #27313f;
+
+    padding: 25px;
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    border-color: #45f3ff;
+    transform: translateY(-5px);
+}
+
+.dashboard-card h3 {
+    color: #45f3ff;
+    margin-bottom: 15px;
+}
+
+.dashboard-card p {
+    margin: 8px 0;
+}
+
+.dashboard-card span {
+    color: white;
+    font-weight: bold;
+}
+
+.status-pending {
+    color: #ffcc00 !important;
+    font-weight: bold;
+}
+
+
+/* ========== ROOM DETAILS ========== */
+
+.room-locked,
+.room-details {
+    max-width: 600px;
+    margin: auto;
+
+    text-align: center;
+
+    padding: 30px;
+
+    background: #131923;
+
+    border: 1px solid #ff007f;
+    border-radius: 12px;
+}
+
+.room-locked {
+    font-size: 18px;
+}
+
+.lock-icon {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.room-locked h3,
+.room-details h3 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.room-details {
+    border-color: #45f3ff;
+}
+
+.room-details p {
+    margin: 12px 0;
+}
+
+.room-details strong {
+    color: #45f3ff;
+    font-size: 18px;
+}
+
+
+/* ========== RESULT SUBMISSION ========== */
+
+.result-section {
+    position: relative;
+}
+
+#result-form {
+    border-top: 3px solid #ff007f;
+}
+
+#result-screenshot {
+    padding: 10px;
+    cursor: pointer;
+}
+
+#result-screenshot::file-selector-button {
+    padding: 9px 15px;
+
+    margin-right: 12px;
+
+    border: none;
+    border-radius: 5px;
+
+    background: #45f3ff;
+    color: #080b10;
+
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#screenshot-preview-box {
+    margin: 20px 0;
+
+    padding: 15px;
+
+    background: #080b10;
+
+    border: 1px solid #27313f;
+    border-radius: 10px;
+
+    text-align: center;
+}
+
+#screenshot-preview-box p {
+    color: #45f3ff;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#screenshot-preview {
+    display: block;
+
+    width: 100%;
+    max-width: 500px;
+    max-height: 400px;
+
+    margin: auto;
+
+    object-fit: contain;
+
+    border-radius: 8px;
+    border: 1px solid #344050;
+}
+
+
+/* ========== CONTACT FORM ========== */
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#contact-form button {
+    padding: 13px;
+
+    border: none;
+
+    background: #45f3ff;
+    color: #080b10;
+
+    border-radius: 6px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+#contact-form button:hover {
+    box-shadow:
+        0 0 20px rgba(69, 243, 255, 0.5);
+
+    transform: translateY(-2px);
+}
+
+
+/* ========== MATCH SCHEDULE ========== */
+
+.match-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.match-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+
+    background: #131923;
+
+    padding: 20px;
+
+    border: 1px solid #27313f;
+    border-radius: 10px;
+}
+
+.empty-message {
+    text-align: center;
+    color: #777;
+}
+
+
+/* ========== LEADERBOARD ========== */
+
+.leaderboard-table {
+    overflow-x: auto;
+    border-radius: 10px;
+
+    border: 1px solid #27313f;
+}
+
+table {
+    width: 100%;
+    min-width: 650px;
+
+    border-collapse: collapse;
+
+    background: #131923;
+}
+
+th,
+td {
+    padding: 15px;
+
+    text-align: left;
+
+    border-bottom: 1px solid #27313f;
+}
+
+th {
+    background: #0d1118;
+    color: #45f3ff;
+}
+
+tbody tr {
+    transition: 0.2s;
+}
+
+tbody tr:hover {
+    background: rgba(69, 243, 255, 0.05);
+}
+
+
+/* ========== WINNERS ========== */
+
+.winner-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.winner-card {
+    background: #131923;
+
+    padding: 30px;
+
+    text-align: center;
+
+    border: 1px solid #27313f;
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.winner-card:hover {
+    border-color: #ffcc00;
+    transform: translateY(-5px);
+}
+
+.trophy {
+    font-size: 50px;
+}
+
+.winner-card h3 {
+    color: white;
+}
+
+
+/* ========== RULES ========== */
+
+.rules-box {
+    max-width: 900px;
+    margin: auto;
+
+    background: #131923;
+
+    padding: 30px;
+
+    border-left: 5px solid #ff007f;
+    border-radius: 10px;
+}
+
+.rules-box p {
+    margin-bottom: 12px;
+
+    padding: 10px;
+
+    background: rgba(8, 11, 16, 0.4);
+
+    border-radius: 5px;
+}
+
+
+/* ========== COMMUNITY ========== */
+
+.community-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.comm-box {
+    padding: 30px;
+
+    text-align: center;
+
+    background: #131923;
+
+    border: 1px solid #27313f;
+    border-radius: 10px;
+}
+
+.comm-box h3 {
+    color: white;
+    font-size: 24px;
+}
+
+.comm-link {
+    display: inline-block;
+
+    margin-top: 15px;
+    padding: 11px 25px;
+
+    color: white;
+    text-decoration: none;
+
+    border-radius: 6px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.comm-link:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.15);
+}
+
+.discord .comm-link {
+    background: #5865f2;
+}
+
+.youtube .comm-link {
+    background: #ff0000;
+}
+
+
+/* ========== FAQ ========== */
+
+.faq-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.faq-item {
+    background: #131923;
+
+    margin-bottom: 15px;
+    padding: 20px;
+
+    border: 1px solid #27313f;
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.faq-item:hover {
+    border-color: #45f3ff;
+}
+
+.faq-item h4 {
+    color: #45f3ff;
+    margin-bottom: 7px;
+}
+
+
+/* ========== ADMIN ========== */
+
+.admin-section {
+    margin: 50px 5%;
+
+    padding: 40px 20px;
+
+    text-align: center;
+
+    background: #131923;
+
+    border: 1px dashed #ff007f;
+    border-radius: 12px;
+}
+
+.admin-section h2 {
+    color: white;
+}
+
+.admin-section p {
+    max-width: 600px;
+    margin: 10px auto;
+}
+
+#admin-login-btn {
+    margin-top: 15px;
+
+    padding: 11px 25px;
+
+    background: transparent;
+
+    color: #ff007f;
+
+    border: 2px solid #ff007f;
+    border-radius: 6px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+#admin-login-btn:hover {
+    background: #ff007f;
+    color: white;
+
+    box-shadow:
+        0 0 20px rgba(255, 0, 127, 0.5);
+}
+
+
+/* ========== AUTH MODAL ========== */
+
+.modal {
+    position: fixed;
+    inset: 0;
+
+    z-index: 2000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background: rgba(0, 0, 0, 0.85);
+
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    position: relative;
+
+    width: 100%;
+    max-width: 400px;
+
+    background: #131923;
+
+    padding: 35px 25px;
+
+    border: 1px solid #45f3ff;
+    border-radius: 12px;
+
+    box-shadow:
+        0 0 30px rgba(69, 243, 255, 0.2);
+}
+
+.modal-content h2 {
+    color: white;
+
+    text-align: center;
+
+    margin-bottom: 20px;
+}
+
+.modal-content input {
+    margin-bottom: 12px;
+}
+
+.modal-content > button:not(.close-btn) {
+    width: 100%;
+
+    padding: 12px;
+
+    margin-top: 8px;
+
+    border: none;
+    border-radius: 6px;
+
+    font-weight: bold;
+}
+
+#signup-btn {
+    background: #45f3ff;
+    color: #080b10;
+}
+
+#signin-btn {
+    background: #ff007f;
+    color: white;
+}
+
+#logout-btn {
+    background: #ff3b3b;
+    color: white;
+}
+
+.close-btn {
+    position: absolute;
+
+    top: 8px;
+    right: 12px;
+
+    border: none;
+
+    background: transparent;
+
+    color: white;
+
+    font-size: 28px;
+}
+
+#auth-message {
+    text-align: center;
+    margin-top: 15px;
+}
+
+
+/* ========== FOOTER ========== */
+
+footer {
+    padding: 40px 5%;
+
+    text-align: center;
+
+    background: #0d1118;
+
+    border-top: 2px solid #27313f;
+}
+
+.footer-logo h2 {
+    color: #45f3ff;
+
+    text-shadow:
+        0 0 10px rgba(69, 243, 255, 0.4);
+}
+
+.footer-links {
+    margin: 20px 0;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 15px;
+}
+
+.footer-links a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #45f3ff;
+}
+
+.copyright {
+    color: #666;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .tournament-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* =========================================
+   MOBILE / TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        display: none;
+
+        position: absolute;
+
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+
+        padding: 20px;
+
+        flex-direction: column;
+        align-items: flex-start;
+
+        background: #0d1118;
+
+        border-bottom: 2px solid #45f3ff;
+    }
+
+    .navbar.active {
+        display: flex;
+    }
+
+    #menu-btn {
+        display: block;
+    }
+
+    .stats,
+    .mode-container,
+    .steps-container,
+    .winner-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 12px 15px;
+    }
+
+    .logo h1 {
+        font-size: 18px;
+    }
+
+    .logo small {
+        font-size: 8px;
+    }
+
+    #login-btn {
+        padding: 7px 10px;
+        font-size: 13px;
+    }
+
+    #menu-btn {
+        padding: 7px 10px;
+    }
+
+    .hero {
+        min-height: 60vh;
+        padding: 50px 20px;
+    }
+
+    .small-title {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .hero h2 {
+        font-size: 42px;
+    }
+
+    .hero-content > p:not(.small-title) {
+        font-size: 15px;
+    }
+
+    .stats,
+    .mode-container,
+    .tournament-container,
+    .steps-container,
+    .dashboard-grid,
+    .winner-container,
+    .community-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .member {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 50px 20px;
+    }
+
+    .section-title h2 {
+        font-size: 26px;
+    }
+
+    #registration-form,
+    #result-form,
+    #contact-form {
+        padding: 20px;
+    }
+
+    .match-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .room-locked,
+    .room-details {
+        padding: 25px 18px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .cta-btn {
+        width: 100%;
+    }
+}
+
+
+/* =========================================
+   VERY SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .logo h1 {
+        font-size: 15px;
+    }
+
+    .header-actions {
+        gap: 5px;
+    }
+
+    #login-btn,
+    #menu-btn {
+        padding: 6px 8px;
+    }
+
+    .hero h2 {
+        font-size: 35px;
+    }
+
+    .section-title h2 {
+        font-size: 23px;
+    }
+}

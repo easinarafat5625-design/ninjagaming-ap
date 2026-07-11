@@ -1,0 +1,1673 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="NINJA GAMING Free Fire Tournament Platform"
+    >
+
+    <title>
+        ᴺᴵᴺᴶᴬɢᴀᴍɪɴɢ❤ | Free Fire Tournament
+    </title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<!-- ========================================
+     ANNOUNCEMENT
+======================================== -->
+
+<div class="announcement-bar">
+    <p id="announcement-text">
+        🔥 Welcome to NINJA GAMING Free Fire Tournament Platform!
+    </p>
+</div>
+
+
+<!-- ========================================
+     HEADER
+======================================== -->
+
+<header class="header">
+
+    <div class="logo">
+        <h1>ᴺᴵᴺᴶᴬɢᴀᴍɪɴɢ❤</h1>
+        <small>FREE FIRE TOURNAMENT</small>
+    </div>
+
+    <nav class="navbar" id="navbar">
+
+        <a href="#home">Home</a>
+        <a href="#tournaments">Tournaments</a>
+        <a href="#matches">Matches</a>
+        <a href="#leaderboard">Leaderboard</a>
+        <a href="#winners">Winners</a>
+        <a href="#rules">Rules</a>
+        <a href="#support">Support</a>
+
+    </nav>
+
+    <div class="header-actions">
+
+        <button id="login-btn">
+            Login
+        </button>
+
+        <button id="menu-btn">
+            ☰
+        </button>
+
+    </div>
+
+</header>
+
+
+<main>
+
+
+<!-- ========================================
+     HERO
+======================================== -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <p class="small-title">
+            FREE FIRE ESPORTS BATTLEFIELD
+        </p>
+
+        <h2>
+            PLAY. COMPETE.
+            <span>DOMINATE.</span>
+        </h2>
+
+        <p>
+            Join Free Fire tournaments,
+            compete against skilled players,
+            climb the leaderboard
+            and become the ultimate champion.
+        </p>
+
+        <div class="hero-buttons">
+
+            <button
+                id="join-btn"
+                class="cta-btn primary"
+            >
+                Join Tournament
+            </button>
+
+            <button
+                id="dashboard-btn"
+                class="cta-btn secondary"
+            >
+                My Dashboard
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     LIVE STATISTICS
+======================================== -->
+
+<section class="stats">
+
+    <div class="stat-box">
+        <h3 id="active-players">0</h3>
+        <p>Active Players</p>
+    </div>
+
+    <div class="stat-box">
+        <h3 id="total-tournaments">0</h3>
+        <p>Total Tournaments</p>
+    </div>
+
+    <div class="stat-box">
+        <h3 id="matches-played">0</h3>
+        <p>Matches Played</p>
+    </div>
+
+    <div class="stat-box">
+        <h3 id="total-champions">0</h3>
+        <p>Champions</p>
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     FREE FIRE GAME MODES
+======================================== -->
+
+<section class="section">
+
+    <div class="section-title">
+
+        <p>CHOOSE YOUR BATTLE</p>
+
+        <h2>
+            Free Fire Game Modes
+        </h2>
+
+    </div>
+
+    <div class="mode-container">
+
+        <div class="mode-card">
+
+            <div class="mode-icon">👤</div>
+
+            <h3>SOLO</h3>
+
+            <p>
+                One player.
+                One battlefield.
+                One champion.
+            </p>
+
+        </div>
+
+
+        <div class="mode-card">
+
+            <div class="mode-icon">👥</div>
+
+            <h3>DUO</h3>
+
+            <p>
+                Team up with one partner
+                and fight together.
+            </p>
+
+        </div>
+
+
+        <div class="mode-card">
+
+            <div class="mode-icon">🛡️</div>
+
+            <h3>SQUAD</h3>
+
+            <p>
+                Build your four-player squad
+                and dominate.
+            </p>
+
+        </div>
+
+
+        <div class="mode-card">
+
+            <div class="mode-icon">⚔️</div>
+
+            <h3>CLASH SQUAD</h3>
+
+            <p>
+                Fast-paced 4 VS 4
+                competitive battle.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     LIVE TOURNAMENTS
+======================================== -->
+
+<section
+    id="tournaments"
+    class="section"
+>
+
+    <div class="section-title">
+
+        <p>COMPETE & WIN</p>
+
+        <h2>
+            Live & Upcoming Tournaments
+        </h2>
+
+    </div>
+
+
+    <div
+        id="tournament-container"
+        class="tournament-container"
+    >
+
+        <!-- DEMO TOURNAMENT -->
+
+        <div
+            class="tournament-card"
+            data-tournament-id="demo"
+        >
+
+            <div class="game-status">
+                UPCOMING
+            </div>
+
+            <h3>
+                Free Fire Squad Battle
+            </h3>
+
+            <p>
+                Prepare your squad
+                for the battlefield.
+            </p>
+
+            <div class="tournament-info">
+
+                <p>
+                    🎮 Mode:
+                    <span>Squad</span>
+                </p>
+
+                <p>
+                    📅 Date:
+                    <span>Coming Soon</span>
+                </p>
+
+                <p>
+                    👥 Slots:
+                    <span>0 / 12</span>
+                </p>
+
+                <p>
+                    💰 Entry Fee:
+                    <span>Free</span>
+                </p>
+
+                <p>
+                    🏆 Prize:
+                    <span>Coming Soon</span>
+                </p>
+
+            </div>
+
+            <button
+                class="register-btn"
+                data-tournament-id="demo"
+                data-tournament-name="Free Fire Squad Battle"
+            >
+                Register Now
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     HOW TO JOIN
+======================================== -->
+
+<section class="section how-to-join">
+
+    <div class="section-title">
+
+        <p>GET STARTED</p>
+
+        <h2>
+            How To Join
+        </h2>
+
+    </div>
+
+
+    <div class="steps-container">
+
+        <div class="step">
+
+            <span>01</span>
+
+            <h3>
+                Create Account
+            </h3>
+
+            <p>
+                Register and create
+                your NINJA GAMING account.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <span>02</span>
+
+            <h3>
+                Add Free Fire Details
+            </h3>
+
+            <p>
+                Enter your correct
+                Free Fire IGN and UID.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <span>03</span>
+
+            <h3>
+                Join Tournament
+            </h3>
+
+            <p>
+                Choose Solo, Duo,
+                Squad or Clash Squad.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <span>04</span>
+
+            <h3>
+                Play & Win
+            </h3>
+
+            <p>
+                Get approved,
+                receive room details
+                and enter the battle.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     TOURNAMENT REGISTRATION
+======================================== -->
+
+<section
+    id="registration"
+    class="section registration-section"
+>
+
+    <div class="section-title">
+
+        <p>ENTER THE BATTLE</p>
+
+        <h2>
+            Tournament Registration
+        </h2>
+
+    </div>
+
+
+    <form id="registration-form">
+
+
+        <!-- TOURNAMENT -->
+
+        <div class="form-group">
+
+            <label for="tournament-select">
+                Select Tournament
+            </label>
+
+            <select
+                id="tournament-select"
+                required
+            >
+
+                <option value="">
+                    Select Tournament
+                </option>
+
+                <option value="demo">
+                    Free Fire Squad Battle
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- FULL NAME -->
+
+        <div class="form-group">
+
+            <label for="player-name">
+                Full Name
+            </label>
+
+            <input
+                type="text"
+                id="player-name"
+                placeholder="Enter your full name"
+                required
+            >
+
+        </div>
+
+
+        <!-- FREE FIRE IGN -->
+
+        <div class="form-group">
+
+            <label for="ff-ign">
+                Free Fire IGN
+            </label>
+
+            <input
+                type="text"
+                id="ff-ign"
+                placeholder="Your In-Game Name"
+                required
+            >
+
+        </div>
+
+
+        <!-- FREE FIRE UID -->
+
+        <div class="form-group">
+
+            <label for="ff-uid">
+                Free Fire UID
+            </label>
+
+            <input
+                type="text"
+                id="ff-uid"
+                placeholder="Enter your Free Fire UID"
+                inputmode="numeric"
+                required
+            >
+
+        </div>
+
+
+        <!-- GAME MODE -->
+
+        <div class="form-group">
+
+            <label for="game-mode">
+                Game Mode
+            </label>
+
+            <select
+                id="game-mode"
+                required
+            >
+
+                <option value="">
+                    Select Mode
+                </option>
+
+                <option value="solo">
+                    Solo
+                </option>
+
+                <option value="duo">
+                    Duo
+                </option>
+
+                <option value="squad">
+                    Squad
+                </option>
+
+                <option value="clash-squad">
+                    Clash Squad
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- TEAM NAME -->
+
+        <div class="form-group">
+
+            <label for="team-name">
+                Team Name
+            </label>
+
+            <input
+                type="text"
+                id="team-name"
+                placeholder="Required for Duo or Squad"
+            >
+
+        </div>
+
+
+        <!-- TEAM MEMBERS -->
+
+        <div
+            id="team-members"
+            class="team-members"
+        >
+
+            <h3>
+                Team Members
+            </h3>
+
+
+            <!-- MEMBER 2 -->
+
+            <div class="member">
+
+                <input
+                    type="text"
+                    id="member-2-ign"
+                    placeholder="Member 2 IGN"
+                >
+
+                <input
+                    type="text"
+                    id="member-2-uid"
+                    placeholder="Member 2 UID"
+                    inputmode="numeric"
+                >
+
+            </div>
+
+
+            <!-- MEMBER 3 -->
+
+            <div class="member">
+
+                <input
+                    type="text"
+                    id="member-3-ign"
+                    placeholder="Member 3 IGN"
+                >
+
+                <input
+                    type="text"
+                    id="member-3-uid"
+                    placeholder="Member 3 UID"
+                    inputmode="numeric"
+                >
+
+            </div>
+
+
+            <!-- MEMBER 4 -->
+
+            <div class="member">
+
+                <input
+                    type="text"
+                    id="member-4-ign"
+                    placeholder="Member 4 IGN"
+                >
+
+                <input
+                    type="text"
+                    id="member-4-uid"
+                    placeholder="Member 4 UID"
+                    inputmode="numeric"
+                >
+
+            </div>
+
+        </div>
+
+
+        <button
+            type="submit"
+            class="submit-registration"
+        >
+            Submit Registration
+        </button>
+
+    </form>
+
+
+    <p
+        id="registration-message"
+        class="form-message"
+    ></p>
+
+</section>
+
+
+<!-- ========================================
+     USER DASHBOARD
+======================================== -->
+
+<section
+    id="user-dashboard"
+    class="section dashboard-section"
+>
+
+    <div class="section-title">
+
+        <p>MY ACCOUNT</p>
+
+        <h2>
+            Player Dashboard
+        </h2>
+
+    </div>
+
+
+    <div class="dashboard-grid">
+
+
+        <!-- PROFILE -->
+
+        <div class="dashboard-card">
+
+            <h3>
+                👤 Player Profile
+            </h3>
+
+            <p>
+                IGN:
+                <span id="dashboard-ign">
+                    Not logged in
+                </span>
+            </p>
+
+            <p>
+                UID:
+                <span id="dashboard-uid">
+                    —
+                </span>
+            </p>
+
+        </div>
+
+
+        <!-- REGISTRATION -->
+
+        <div class="dashboard-card">
+
+            <h3>
+                🎮 Registration
+            </h3>
+
+            <p>
+                Tournament:
+
+                <span id="dashboard-tournament">
+                    None
+                </span>
+
+            </p>
+
+            <p>
+
+                Status:
+
+                <span
+                    id="registration-status"
+                    class="status-pending"
+                >
+                    No Registration
+                </span>
+
+            </p>
+
+        </div>
+
+
+        <!-- RESULT STATUS -->
+
+        <div class="dashboard-card">
+
+            <h3>
+                📸 Match Result
+            </h3>
+
+            <p>
+
+                Verification:
+
+                <span id="result-verification-status">
+                    No Result Submitted
+                </span>
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     PRIVATE ROOM DETAILS
+======================================== -->
+
+<section
+    id="room-section"
+    class="section room-section"
+>
+
+    <div class="section-title">
+
+        <p>APPROVED PLAYERS ONLY</p>
+
+        <h2>
+            Match Room Details
+        </h2>
+
+    </div>
+
+
+    <!-- LOCKED -->
+
+    <div
+        id="room-locked"
+        class="room-locked"
+    >
+
+        <div class="lock-icon">
+            🔒
+        </div>
+
+        <h3>
+            Room Details Locked
+        </h3>
+
+        <p>
+            Room ID and Password
+            will only be shown
+            to approved players
+            when released by the admin.
+        </p>
+
+    </div>
+
+
+    <!-- UNLOCKED -->
+
+    <div
+        id="room-details"
+        class="room-details hidden"
+    >
+
+        <h3>
+            🎮 Match Access
+        </h3>
+
+        <p>
+            Room ID:
+
+            <strong id="room-id">
+                —
+            </strong>
+        </p>
+
+
+        <p>
+            Password:
+
+            <strong id="room-password">
+                —
+            </strong>
+        </p>
+
+
+        <p>
+            Match Time:
+
+            <strong id="room-match-time">
+                —
+            </strong>
+        </p>
+
+
+        <p>
+            Map:
+
+            <strong id="room-map">
+                —
+            </strong>
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     MATCH RESULT SUBMISSION
+======================================== -->
+
+<section
+    id="result-submission"
+    class="section result-section"
+>
+
+    <div class="section-title">
+
+        <p>SUBMIT YOUR RESULT</p>
+
+        <h2>
+            Match Result Verification
+        </h2>
+
+    </div>
+
+
+    <form id="result-form">
+
+
+        <!-- TOURNAMENT -->
+
+        <div class="form-group">
+
+            <label for="result-tournament">
+                Tournament
+            </label>
+
+            <select
+                id="result-tournament"
+                required
+            >
+
+                <option value="">
+                    Select Tournament
+                </option>
+
+                <option value="demo">
+                    Free Fire Squad Battle
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- IGN -->
+
+        <div class="form-group">
+
+            <label for="result-ign">
+                Free Fire IGN
+            </label>
+
+            <input
+                type="text"
+                id="result-ign"
+                placeholder="Your In-Game Name"
+                required
+            >
+
+        </div>
+
+
+        <!-- UID -->
+
+        <div class="form-group">
+
+            <label for="result-uid">
+                Free Fire UID
+            </label>
+
+            <input
+                type="text"
+                id="result-uid"
+                placeholder="Your Free Fire UID"
+                inputmode="numeric"
+                required
+            >
+
+        </div>
+
+
+        <!-- KILLS -->
+
+        <div class="form-group">
+
+            <label for="result-kills">
+                Total Kills
+            </label>
+
+            <input
+                type="number"
+                id="result-kills"
+                min="0"
+                placeholder="Example: 7"
+                required
+            >
+
+        </div>
+
+
+        <!-- POSITION -->
+
+        <div class="form-group">
+
+            <label for="result-position">
+                Final Position
+            </label>
+
+            <input
+                type="number"
+                id="result-position"
+                min="1"
+                placeholder="Example: 1"
+                required
+            >
+
+        </div>
+
+
+        <!-- BOOYAH -->
+
+        <div class="form-group">
+
+            <label for="result-booyah">
+                Booyah?
+            </label>
+
+            <select
+                id="result-booyah"
+                required
+            >
+
+                <option value="">
+                    Select
+                </option>
+
+                <option value="yes">
+                    Yes 🏆
+                </option>
+
+                <option value="no">
+                    No
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- SCREENSHOT -->
+
+        <div class="form-group">
+
+            <label for="result-screenshot">
+                Match Result Screenshot
+            </label>
+
+            <input
+                type="file"
+                id="result-screenshot"
+                accept="image/png,image/jpeg,image/webp"
+                required
+            >
+
+            <small>
+                Upload a clear screenshot
+                of your Free Fire match result.
+            </small>
+
+        </div>
+
+
+        <!-- SCREENSHOT PREVIEW -->
+
+        <div
+            id="screenshot-preview-box"
+            class="hidden"
+        >
+
+            <p>
+                Screenshot Preview:
+            </p>
+
+            <img
+                id="screenshot-preview"
+                src=""
+                alt="Match Result Screenshot Preview"
+            >
+
+        </div>
+
+
+        <!-- SUBMIT -->
+
+        <button
+            type="submit"
+            class="submit-registration"
+        >
+            Upload Result For Verification
+        </button>
+
+
+        <p
+            id="result-upload-status"
+            class="form-message"
+        ></p>
+
+    </form>
+
+</section>
+
+
+<!-- ========================================
+     MATCH SCHEDULE
+======================================== -->
+
+<section
+    id="matches"
+    class="section"
+>
+
+    <div class="section-title">
+
+        <p>BATTLE SCHEDULE</p>
+
+        <h2>
+            Upcoming Matches
+        </h2>
+
+    </div>
+
+
+    <div
+        id="match-container"
+        class="match-container"
+    >
+
+        <p class="empty-message">
+            Match schedule
+            will appear here.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     LEADERBOARD
+======================================== -->
+
+<section
+    id="leaderboard"
+    class="section"
+>
+
+    <div class="section-title">
+
+        <p>TOP SURVIVORS</p>
+
+        <h2>
+            Free Fire Leaderboard
+        </h2>
+
+    </div>
+
+
+    <div class="leaderboard-table">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Rank</th>
+
+                    <th>
+                        Player / Team
+                    </th>
+
+                    <th>Matches</th>
+
+                    <th>Kills</th>
+
+                    <th>Booyah</th>
+
+                    <th>Points</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody id="leaderboard-body">
+
+                <tr>
+
+                    <td colspan="6">
+
+                        Leaderboard data
+                        will appear here.
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     WINNERS
+======================================== -->
+
+<section
+    id="winners"
+    class="section"
+>
+
+    <div class="section-title">
+
+        <p>HALL OF FAME</p>
+
+        <h2>
+            Free Fire Champions
+        </h2>
+
+    </div>
+
+
+    <div
+        id="winner-container"
+        class="winner-container"
+    >
+
+        <div class="winner-card">
+
+            <div class="trophy">
+                🏆
+            </div>
+
+            <h3>
+                Champion Coming Soon
+            </h3>
+
+            <p>
+                Tournament winners
+                will appear here.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     TOURNAMENT RULES
+======================================== -->
+
+<section
+    id="rules"
+    class="section rules"
+>
+
+    <div class="section-title">
+
+        <p>FAIR PLAY</p>
+
+        <h2>
+            Tournament Rules
+        </h2>
+
+    </div>
+
+
+    <div class="rules-box">
+
+        <p>
+            01. Players must use their
+            correct Free Fire IGN and UID.
+        </p>
+
+        <p>
+            02. Hacks, scripts,
+            cheating tools and unfair play
+            are strictly prohibited.
+        </p>
+
+        <p>
+            03. Players must join
+            the match before the deadline.
+        </p>
+
+        <p>
+            04. Sharing private
+            Room ID or Password
+            is prohibited.
+        </p>
+
+        <p>
+            05. Tournament results
+            will be verified
+            before rewards are distributed.
+        </p>
+
+        <p>
+            06. Fake or edited result
+            screenshots may result
+            in disqualification.
+        </p>
+
+        <p>
+            07. Admin decisions
+            regarding tournament disputes
+            will follow the published rules.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     COMMUNITY
+======================================== -->
+
+<section class="section community-section">
+
+    <div class="section-title">
+
+        <p>JOIN THE COMMUNITY</p>
+
+        <h2>
+            Connect With NINJA GAMING
+        </h2>
+
+    </div>
+
+
+    <div class="community-grid">
+
+
+        <div class="comm-box discord">
+
+            <h3>
+                Discord
+            </h3>
+
+            <p>
+                Join our community
+                for tournament announcements.
+            </p>
+
+            <a
+                href="#"
+                id="discord-link"
+                class="comm-link"
+            >
+                Join Discord
+            </a>
+
+        </div>
+
+
+        <div class="comm-box youtube">
+
+            <h3>
+                YouTube
+            </h3>
+
+            <p>
+                Watch tournament
+                streams and highlights.
+            </p>
+
+            <a
+                href="#"
+                id="youtube-link"
+                class="comm-link"
+            >
+                Subscribe
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     FAQ
+======================================== -->
+
+<section class="section">
+
+    <div class="section-title">
+
+        <p>NEED HELP?</p>
+
+        <h2>
+            Frequently Asked Questions
+        </h2>
+
+    </div>
+
+
+    <div class="faq-container">
+
+
+        <div class="faq-item">
+
+            <h4>
+                How do I join a tournament?
+            </h4>
+
+            <p>
+                Create an account,
+                select a tournament
+                and submit your correct
+                Free Fire information.
+            </p>
+
+        </div>
+
+
+        <div class="faq-item">
+
+            <h4>
+                How do I receive
+                Room ID and Password?
+            </h4>
+
+            <p>
+                Approved players
+                can view room details
+                from their dashboard
+                when released by the admin.
+            </p>
+
+        </div>
+
+
+        <div class="faq-item">
+
+            <h4>
+                How is my registration approved?
+            </h4>
+
+            <p>
+                The tournament admin
+                reviews your registration
+                and changes its status.
+            </p>
+
+        </div>
+
+
+        <div class="faq-item">
+
+            <h4>
+                How are match results verified?
+            </h4>
+
+            <p>
+                Submit your match information
+                and a clear result screenshot.
+                The admin will review it
+                before updating the leaderboard.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     SUPPORT
+======================================== -->
+
+<section
+    id="support"
+    class="section"
+>
+
+    <div class="section-title">
+
+        <p>CONTACT US</p>
+
+        <h2>
+            Support Ticket
+        </h2>
+
+    </div>
+
+
+    <form id="contact-form">
+
+
+        <input
+            type="text"
+            id="support-ign"
+            placeholder="Your Free Fire IGN"
+            required
+        >
+
+
+        <input
+            type="email"
+            id="support-email"
+            placeholder="Your Email"
+            required
+        >
+
+
+        <textarea
+            id="support-message"
+            placeholder="Describe your problem..."
+            rows="6"
+            required
+        ></textarea>
+
+
+        <button type="submit">
+            Submit Ticket
+        </button>
+
+    </form>
+
+
+    <p
+        id="support-status"
+        class="form-message"
+    ></p>
+
+</section>
+
+
+<!-- ========================================
+     ADMIN
+======================================== -->
+
+<section class="admin-section">
+
+    <h2>
+        ADMIN CONTROL PANEL
+    </h2>
+
+    <p>
+        Secure tournament management
+        area for authorized
+        administrators only.
+    </p>
+
+    <button id="admin-login-btn">
+        Admin Login
+    </button>
+
+</section>
+
+
+</main>
+
+
+<!-- ========================================
+     LOGIN / SIGNUP MODAL
+======================================== -->
+
+<div
+    id="auth-modal"
+    class="modal hidden"
+>
+
+    <div class="modal-content">
+
+
+        <button
+            id="close-auth"
+            class="close-btn"
+        >
+            ×
+        </button>
+
+
+        <h2>
+            Player Account
+        </h2>
+
+
+        <input
+            type="email"
+            id="auth-email"
+            placeholder="Email"
+        >
+
+
+        <input
+            type="password"
+            id="auth-password"
+            placeholder="Password"
+        >
+
+
+        <button id="signup-btn">
+            Create Account
+        </button>
+
+
+        <button id="signin-btn">
+            Login
+        </button>
+
+
+        <button
+            id="logout-btn"
+            class="hidden"
+        >
+            Logout
+        </button>
+
+
+        <p id="auth-message"></p>
+
+    </div>
+
+</div>
+
+
+<!-- ========================================
+     FOOTER
+======================================== -->
+
+<footer>
+
+
+    <div class="footer-logo">
+
+        <h2>
+            ᴺᴵᴺᴶᴬɢᴀᴍɪɴɢ❤
+        </h2>
+
+        <p>
+            Free Fire Tournament Platform
+        </p>
+
+    </div>
+
+
+    <div class="footer-links">
+
+        <a href="#home">
+            Home
+        </a>
+
+        <a href="#tournaments">
+            Tournaments
+        </a>
+
+        <a href="#matches">
+            Matches
+        </a>
+
+        <a href="#leaderboard">
+            Leaderboard
+        </a>
+
+        <a href="#winners">
+            Winners
+        </a>
+
+        <a href="#rules">
+            Rules
+        </a>
+
+    </div>
+
+
+    <div class="copyright">
+
+        <p>
+            © 2026 ᴺᴵᴺᴶᴬɢᴀᴍɪɴɢ❤
+            | All Rights Reserved
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- ========================================
+     JAVASCRIPT
+======================================== -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

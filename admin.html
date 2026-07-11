@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="NINJA GAMING Free Fire Tournament Admin Panel"
+    >
+
+    <title>
+        Admin Panel | ᴺᴵᴺᴶᴬɢᴀᴍɪɴɢ❤
+    </title>
+
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+
+<body>
+
+
+<!-- ========================================
+     ADMIN LOGIN
+======================================== -->
+
+<section
+    id="admin-login-section"
+    class="admin-login-section"
+>
+
+    <div class="admin-login-box">
+
+        <div class="admin-logo">
+            🎮
+        </div>
+
+        <h1>
+            ᴺᴵᴺᴶᴬɢᴀᴍɪɴɢ❤
+        </h1>
+
+        <p>
+            ADMIN CONTROL PANEL
+        </p>
+
+
+        <form id="admin-login-form">
+
+            <div class="form-group">
+
+                <label for="admin-email">
+                    Admin Email
+                </label>
+
+                <input
+                    type="email"
+                    id="admin-email"
+                    placeholder="Enter admin email"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="admin-password">
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    id="admin-password"
+                    placeholder="Enter password"
+                    required
+                >
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="admin-login-btn"
+            >
+                Login To Admin Panel
+            </button>
+
+
+            <p
+                id="admin-login-message"
+                class="message"
+            ></p>
+
+        </form>
+
+
+        <a
+            href="index.html"
+            class="back-home"
+        >
+            ← Back To Tournament Website
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================================
+     ADMIN DASHBOARD
+======================================== -->
+
+<div
+    id="admin-dashboard"
+    class="admin-dashboard hidden"
+>
+
+
+<!-- ========================================
+     SIDEBAR
+======================================== -->
+
+<aside
+    id="admin-sidebar"
+    class="admin-sidebar"
+>
+
+    <div class="sidebar-logo">
+
+        <h2>
+            NINJA GAMING
+        </h2>
+
+        <p>
+            ADMIN PANEL
+        </p>
+
+    </div>
+
+
+    <nav class="admin-nav">
+
+        <button
+            class="nav-btn active"
+            data-section="dashboard-section"
+        >
+            🏠 Dashboard
+        </button>
+
+
+        <button
+            class="nav-btn"
+            data-section="tournament-section"
+        >
+            🏆 Tournaments
+        </button>
+
+
+        <button
+            class="nav-btn"
+            data-section="registration-section"
+        >
+            👥 Registrations
+        </button>
+
+
+        <button
+            class="nav-btn"
+            data-section="room-management-section"
+        >
+            🔐 Room Management
+        </button>
+
+
+        <button
+            class="nav-btn"
+            data-section="result-section"
+        >
+            📸 Result Verification
+        </button>
+
+
+        <button
+            class="nav-btn"
+            data-section="leaderboard-section"
+        >
+            📊 Leaderboard
+        </button>
+
+
+        <button
+            class="nav-btn"
+            data-section="winner-section"
+        >
+            🥇 Winners
+        </button>
+
+
+        <button
+            class="nav-btn"
+            data-section="match-section"
+        >
+            📅 Matches
+        </button>
+
+
+        <button
+            class="nav-btn"
+            data-section="announcement-section"
+        >
+            📢 Announcement
+        </button>
+
+
+        <button
+            class="nav-btn"
+            data-section="support-section"
+        >
+            💬 Support Tickets
+        </button>
+
+    </nav>
+
+
+    <button
+        id="admin-logout-btn"
+        class="logout-btn"
+    >
+        🚪 Logout
+    </button>
+
+</aside>
+
+
+
+<!-- ========================================
+     MAIN ADMIN AREA
+======================================== -->
+
+<div class="admin-main">
+
+
+<!-- ========================================
+     TOP BAR
+======================================== -->
+
+<header class="admin-header">
+
+    <button
+        id="sidebar-menu-btn"
+        class="sidebar-menu-btn"
+    >
+        ☰
+    </button>
+
+
+    <div>
+
+        <h2>
+            Admin Control Panel
+        </h2>
+
+        <p>
+            Manage NINJA GAMING tournaments
+        </p>
+
+    </div>
+
+
+    <div class="admin-profile">
+
+        <span>
+            🔴 ADMIN
+        </span>
+
+    </div>
+
+</header>
+
+
+
+<main class="admin-content">
+
+
+<!-- ========================================
+     DASHBOARD
+======================================== -->
+
+<section
+    id="dashboard-section"
+    class="admin-page active-section"
+>
+
+    <div class="page-title">
+
+        <h1>
+            Dashboard
+        </h1>
+
+        <p>
+            Tournament platform overview
+        </p>
+
+    </div>
+
+
+    <div class="admin-stats">
+
+
+        <div class="admin-stat-card">
+
+            <div class="stat-icon">
+                👥
+            </div>
+
+            <h3 id="admin-total-players">
+                0
+            </h3>
+
+            <p>
+                Total Players
+            </p>
+
+        </div>
+
+
+        <div class="admin-stat-card">
+
+            <div class="stat-icon">
+                🏆
+            </div>
+
+            <h3 id="admin-total-tournaments">
+                0
+            </h3>
+
+            <p>
+                Tournaments
+            </p>
+
+        </div>
+
+
+        <div class="admin-stat-card">
+
+            <div class="stat-icon">
+                ⏳
+            </div>
+
+            <h3 id="admin-pending-registrations">
+                0
+            </h3>
+
+            <p>
+                Pending Registrations
+            </p>
+
+        </div>
+
+
+        <div class="admin-stat-card">
+
+            <div class="stat-icon">
+                📸
+            </div>
+
+            <h3 id="admin-pending-results">
+                0
+            </h3>
+
+            <p>
+                Pending Results
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================================
+     TOURNAMENT MANAGEMENT
+======================================== -->
+
+<section
+    id="tournament-section"
+    class="admin-page"
+>
+
+    <div class="page-title">
+
+        <h1>
+            Tournament Management
+        </h1>
+
+        <p>
+            Create and manage tournaments
+        </p>
+
+    </div>
+
+
+    <div class="admin-panel-box">
+
+        <h2>
+            ➕ Create Tournament
+        </h2>
+
+
+        <form id="create-tournament-form">
+
+
+            <div class="form-grid">
+
+
+                <div class="form-group">
+
+                    <label for="tournament-name">
+                        Tournament Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="tournament-name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="tournament-mode">
+                        Game Mode
+                    </label>
+
+                    <select
+                        id="tournament-mode"
+                        required
+                    >
+
+                        <option value="">
+                            Select Mode
+                        </option>
+
+                        <option value="Solo">
+                            Solo
+                        </option>
+
+                        <option value="Duo">
+                            Duo
+                        </option>
+
+                        <option value="Squad">
+                            Squad
+                        </option>
+
+                        <option value="Clash Squad">
+                            Clash Squad
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="tournament-date">
+                        Date
+                    </label>
+
+                    <input
+                        type="date"
+                        id="tournament-date"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="tournament-time">
+                        Time
+                    </label>
+
+                    <input
+                        type="time"
+                        id="tournament-time"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="tournament-slots">
+                        Total Slots
+                    </label>
+
+                    <input
+                        type="number"
+                        id="tournament-slots"
+                        min="1"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="tournament-entry">
+                        Entry Fee
+                    </label>
+
+                    <input
+                        type="text"
+                        id="tournament-entry"
+                        placeholder="Free / $1"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="tournament-prize">
+                        Prize
+                    </label>
+
+                    <input
+                        type="text"
+                        id="tournament-prize"
+                        placeholder="Example: $50"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="tournament-status">
+                        Status
+                    </label>
+
+                    <select
+                        id="tournament-status"
+                        required
+                    >
+
+                        <option value="UPCOMING">
+                            Upcoming
+                        </option>
+
+                        <option value="LIVE">
+                            Live
+                        </option>
+
+                        <option value="COMPLETED">
+                            Completed
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="tournament-description">
+                    Description
+                </label>
+
+                <textarea
+                    id="tournament-description"
+                    rows="5"
+                    placeholder="Tournament description..."
+                    required
+                ></textarea>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="primary-admin-btn"
+            >
+                Create Tournament
+            </button>
+
+
+            <p
+                id="tournament-message"
+                class="message"
+            ></p>
+
+        </form>
+
+    </div>
+
+
+    <div class="admin-panel-box">
+
+        <h2>
+            🏆 All Tournaments
+        </h2>
+
+
+        <div
+            id="admin-tournament-list"
+            class="admin-card-list"
+        >
+
+            <p class="empty-data">
+                No tournaments found.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================================
+     PLAYER REGISTRATIONS
+======================================== -->
+
+<section
+    id="registration-section"
+    class="admin-page"
+>
+
+    <div class="page-title">
+
+        <h1>
+            Player Registrations
+        </h1>
+
+        <p>
+            Approve or reject tournament players
+        </p>
+
+    </div>
+
+
+    <div class="admin-panel-box">
+
+
+        <div class="filter-area">
+
+            <select id="registration-filter">
+
+                <option value="all">
+                    All Registrations
+                </option>
+
+                <option value="pending">
+                    Pending
+                </option>
+
+                <option value="approved">
+                    Approved
+                </option>
+
+                <option value="rejected">
+                    Rejected
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <div
+            id="registration-list"
+            class="admin-card-list"
+        >
+
+            <p class="empty-data">
+                No registrations found.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================================
+     ROOM MANAGEMENT
+======================================== -->
+
+<section
+    id="room-management-section"
+    class="admin-page"
+>
+
+    <div class="page-title">
+
+        <h1>
+            Room Management
+        </h1>
+
+        <p>
+            Add private Free Fire room details
+        </p>
+
+    </div>
+
+
+    <div class="admin-panel-box">
+
+        <form id="room-form">
+
+
+            <div class="form-grid">
+
+
+                <div class="form-group">
+
+                    <label for="room-tournament">
+                        Tournament
+                    </label>
+
+                    <select
+                        id="room-tournament"
+                        required
+                    >
+
+                        <option value="">
+                            Select Tournament
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="admin-room-id">
+                        Room ID
+                    </label>
+
+                    <input
+                        type="text"
+                        id="admin-room-id"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="admin-room-password">
+                        Room Password
+                    </label>
+
+                    <input
+                        type="text"
+                        id="admin-room-password"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="room-match-time">
+                        Match Time
+                    </label>
+
+                    <input
+                        type="datetime-local"
+                        id="room-match-time"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="room-map">
+                        Map
+                    </label>
+
+                    <select
+                        id="room-map"
+                        required
+                    >
+
+                        <option value="">
+                            Select Map
+                        </option>
+
+                        <option value="Bermuda">
+                            Bermuda
+                        </option>
+
+                        <option value="Purgatory">
+                            Purgatory
+                        </option>
+
+                        <option value="Kalahari">
+                            Kalahari
+                        </option>
+
+                        <option value="Alpine">
+                            Alpine
+                        </option>
+
+                        <option value="NexTerra">
+                            NexTerra
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="primary-admin-btn"
+            >
+                Save Room Details
+            </button>
+
+
+            <p
+                id="room-message"
+                class="message"
+            ></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================================
+     RESULT VERIFICATION
+======================================== -->
+
+<section
+    id="result-section"
+    class="admin-page"
+>
+
+    <div class="page-title">
+
+        <h1>
+            Result Verification
+        </h1>
+
+        <p>
+            Review submitted match screenshots
+        </p>
+
+    </div>
+
+
+    <div
+        id="result-list"
+        class="admin-card-list"
+    >
+
+        <p class="empty-data">
+            No results waiting for verification.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================================
+     LEADERBOARD MANAGEMENT
+======================================== -->
+
+<section
+    id="leaderboard-section"
+    class="admin-page"
+>
+
+    <div class="page-title">
+
+        <h1>
+            Leaderboard Management
+        </h1>
+
+        <p>
+            Add or update player scores
+        </p>
+
+    </div>
+
+
+    <div class="admin-panel-box">
+
+
+        <form id="leaderboard-form">
+
+
+            <div class="form-grid">
+
+
+                <div class="form-group">
+
+                    <label for="leaderboard-name">
+                        Player / Team
+                    </label>
+
+                    <input
+                        type="text"
+                        id="leaderboard-name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="leaderboard-matches">
+                        Matches
+                    </label>
+
+                    <input
+                        type="number"
+                        id="leaderboard-matches"
+                        min="0"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="leaderboard-kills">
+                        Kills
+                    </label>
+
+                    <input
+                        type="number"
+                        id="leaderboard-kills"
+                        min="0"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="leaderboard-booyah">
+                        Booyah
+                    </label>
+
+                    <input
+                        type="number"
+                        id="leaderboard-booyah"
+                        min="0"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="leaderboard-points">
+                        Points
+                    </label>
+
+                    <input
+                        type="number"
+                        id="leaderboard-points"
+                        min="0"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="primary-admin-btn"
+            >
+                Add To Leaderboard
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <div class="admin-panel-box">
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Rank</th>
+
+                        <th>
+                            Player / Team
+                        </th>
+
+                        <th>Matches</th>
+
+                        <th>Kills</th>
+
+                        <th>Booyah</th>
+
+                        <th>Points</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody id="admin-leaderboard-body">
+
+                    <tr>
+
+                        <td colspan="7">
+
+                            No leaderboard data.
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================================
+     WINNER MANAGEMENT
+======================================== -->
+
+<section
+    id="winner-section"
+    class="admin-page"
+>
+
+    <div class="page-title">
+
+        <h1>
+            Winner Management
+        </h1>
+
+        <p>
+            Publish tournament champions
+        </p>
+
+    </div>
+
+
+    <div class="admin-panel-box">
+
+        <form id="winner-form">
+
+
+            <div class="form-grid">
+
+
+                <div class="form-group">
+
+                    <label for="winner-name">
+                        Winner Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="winner-name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="winner-tournament">
+                        Tournament
+                    </label>
+
+                    <input
+                        type="text"
+                        id="winner-tournament"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="winner-prize">
+                        Prize
+                    </label>
+
+                    <input
+                        type="text"
+                        id="winner-prize"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="primary-admin-btn"
+            >
+                Publish Winner
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <div
+        id="admin-winner-list"
+        class="admin-card-list"
+    >
+
+        <p class="empty-data">
+            No winners published.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================================
+     MATCH MANAGEMENT
+======================================== -->
+
+<section
+    id="match-section"
+    class="admin-page"
+>
+
+    <div class="page-title">
+
+        <h1>
+            Match Schedule
+        </h1>
+
+        <p>
+            Create upcoming match schedules
+        </p>
+
+    </div>
+
+
+    <div class="admin-panel-box">
+
+        <form id="match-form">
+
+
+            <div class="form-grid">
+
+
+                <div class="form-group">
+
+                    <label for="match-name">
+                        Match Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="match-name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="match-date">
+                        Match Date
+                    </label>
+
+                    <input
+                        type="date"
+                        id="match-date"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="match-time">
+                        Match Time
+                    </label>
+
+                    <input
+                        type="time"
+                        id="match-time"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="match-mode">
+                        Mode
+                    </label>
+
+                    <select
+                        id="match-mode"
+                        required
+                    >
+
+                        <option value="">
+                            Select Mode
+                        </option>
+
+                        <option value="Solo">
+                            Solo
+                        </option>
+
+                        <option value="Duo">
+                            Duo
+                        </option>
+
+                        <option value="Squad">
+                            Squad
+                        </option>
+
+                        <option value="Clash Squad">
+                            Clash Squad
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="primary-admin-btn"
+            >
+                Add Match
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <div
+        id="admin-match-list"
+        class="admin-card-list"
+    >
+
+        <p class="empty-data">
+            No matches scheduled.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================================
+     ANNOUNCEMENT MANAGEMENT
+======================================== -->
+
+<section
+    id="announcement-section"
+    class="admin-page"
+>
+
+    <div class="page-title">
+
+        <h1>
+            Announcement
+        </h1>
+
+        <p>
+            Update the website announcement
+        </p>
+
+    </div>
+
+
+    <div class="admin-panel-box">
+
+        <form id="announcement-form">
+
+
+            <div class="form-group">
+
+                <label for="admin-announcement">
+                    Announcement Message
+                </label>
+
+                <textarea
+                    id="admin-announcement"
+                    rows="5"
+                    placeholder="Write announcement..."
+                    required
+                ></textarea>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="primary-admin-btn"
+            >
+                Publish Announcement
+            </button>
+
+
+            <p
+                id="announcement-message"
+                class="message"
+            ></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================================
+     SUPPORT TICKETS
+======================================== -->
+
+<section
+    id="support-section"
+    class="admin-page"
+>
+
+    <div class="page-title">
+
+        <h1>
+            Support Tickets
+        </h1>
+
+        <p>
+            View player support requests
+        </p>
+
+    </div>
+
+
+    <div
+        id="support-ticket-list"
+        class="admin-card-list"
+    >
+
+        <p class="empty-data">
+            No support tickets.
+        </p>
+
+    </div>
+
+</section>
+
+
+</main>
+
+</div>
+
+</div>
+
+
+
+<!-- ========================================
+     JAVASCRIPT
+======================================== -->
+
+<script src="admin.js"></script>
+
+
+</body>
+
+</html>
